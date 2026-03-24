@@ -1,0 +1,598 @@
+:root {
+    --primary-color: #151931;
+    --secondary-color: #FACA22;
+    --background-color: #0D0F1B;
+    --background-color-secondary: #F7F7F7;
+    --primary-color-second: #46435E;
+    --color-light: #D9DAE7;
+    --color-light-second: #D8D9E6;
+    --color-shade: #6A6D8D;
+    --faqs-background-color: #F3F2FA;
+}
+
+.bg-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.animated-section {
+    position: relative;
+    z-index: 1;
+}
+
+/* fonts  */
+.poppins-thin {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.poppins-light {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.poppins-bold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+}
+
+.text-color {
+    color: var(--color-light);
+}
+
+.text-color-second {
+    color: var(--color-light-second);
+}
+
+.text-color-third {
+    color: var(--primary-color-second);
+}
+
+.text-pricing {
+    color: #7F5C9C;
+}
+
+.letter-spacing {
+    letter-spacing: 1px;
+}
+
+.text-custom-secondary {
+    color: var(--secondary-color);
+}
+
+.custom-secondary {
+    background-color: var(--secondary-color);
+}
+
+.custom-light-second {
+    background-color: var(--color-light-second);
+}
+
+.custom-primary {
+    background-color: var(--primary-color);
+}
+
+
+/* sidebar  */
+.sidebar {
+    height: 100vh;
+    position: fixed;
+    background-color: var(--primary-color);
+}
+
+.profile-picture {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.name {
+    width: 100%;
+    background-color: var(--secondary-color);
+    position: absolute;
+    top: 28%;
+}
+
+.background-color {
+    background-color: var(--background-color);
+}
+
+.background-color-light {
+    background-color: #FFFFFF;
+}
+
+.background-color-secondary {
+    background-color: var(--background-color-secondary);
+}
+
+.background-color-second {
+    background-color: var(--secondary-color);
+}
+
+
+
+nav a:hover :is(i, span) {
+    color: var(--secondary-color);
+}
+
+nav a.active :is(i, span) {
+    color: var(--secondary-color) !important;
+}
+
+.padding-two {
+    padding: 0px 2px;
+}
+
+.dropdown-item:hover {
+    background-color: var(--secondary-color);
+    color: black !important;
+}
+
+/* home section  */
+
+.header {
+    height: 3.75rem;
+}
+
+@media (max-width: 991px) {
+    .header {
+        position: sticky;
+        top: 0;
+        z-index: 1050;
+    }
+}
+
+.contact-me {
+    width: 4.69rem;
+    height: 100%;
+    background-color: var(--secondary-color);
+}
+
+.contact-me:hover {
+    background-color: #FFFFFF;
+}
+
+.home-section {
+    position: relative;
+}
+
+.home-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/header-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.27;
+    z-index: -1;
+}
+
+.cursor {
+    display: inline-block;
+    width: 2px;
+    animation: blink 0.7s infinite;
+    margin-left: 2px;
+}
+
+@keyframes blink {
+
+    0%,
+    50%,
+    100% {
+        opacity: 1;
+    }
+
+    25%,
+    75% {
+        opacity: 0;
+    }
+}
+
+.cv-button {
+    transition: all 0.3s ease;
+}
+
+.cv-button:hover {
+    background-color: #FFFFFF;
+    transform: scale(1.06);
+}
+
+.cv-button-second {
+    transition: all 0.3s ease;
+}
+
+.cv-button-second:hover {
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    transform: scale(1.06);
+}
+
+.icons {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--color-shade);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.icons a {
+    color: var(--color-shade);
+}
+
+.icons:hover {
+    border: 1px solid var(--secondary-color);
+    transform: scale(0.9);
+}
+
+.icons:hover a {
+    color: var(--secondary-color);
+    transform: scale(0.9);
+}
+
+/* about section  */
+
+.about-section {
+    height: 56.25rem;
+}
+
+.section-top {
+    height: 14%;
+}
+
+.section-middle {
+    height: 60%;
+}
+
+.section-bottom {
+    height: 20%;
+}
+
+.image {
+    width: 100%;
+    height: 88%;
+    background-image: url("../images/work-is-a-breeze.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 1.2rem;
+}
+
+.custom-font-size {
+    font-size: 1.02rem;
+}
+
+.personal-info {
+    height: 28%;
+}
+
+
+/* resume section  */
+.card-border {
+    box-shadow: 0px 25px #F2F2F3;
+}
+
+.card-width {
+    width: 48%;
+}
+
+
+.progress {
+    height: 5px;
+}
+
+
+
+.progress-bar {
+    width: 0;
+}
+
+/* services section  */
+.service-icon {
+    width: 3.9rem;
+    height: 3.9rem;
+}
+
+.service-card {
+    width: 32%;
+    box-shadow: 0px 0px 20px 0px #00000020;
+    transition: all 0.5s ease;
+}
+
+.service-card:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.03);
+}
+
+/* work offer  */
+.service-icon-second {
+    width: 4.2rem;
+    height: 4.2rem;
+}
+
+.custom-border {
+    border: 3px solid var(--secondary-color);
+}
+
+.hire-me {
+    transition: all 0.3s ease;
+}
+
+.hire-me:hover {
+    transform: scale(1.06);
+}
+
+.parallax-section {
+    background-image: url("../images/hire-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* FAQS  */
+.faqs-bg {
+    background-color: var(--faqs-background-color);
+    border: 1px solid #6a6d8d69;
+    /* border-radius: 0.5rem; */
+}
+
+
+/* portfolio section  */
+.categories li {
+    cursor: pointer;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-categories {
+    border-radius: 0px !important;
+}
+
+
+.custom-positioning {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.active-category-border {
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+.active-category-span {
+    color: var(--secondary-color);
+}
+
+.image-container img {
+    /* width: 100%;
+    object-fit: contain; */
+
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.image-container {
+    position: relative;
+}
+
+/* .image-container .overlay-text {
+    position: absolute;
+    top: 50%;
+    left:24%;
+    transform: translateY(-50%);
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+    transition: all 0.4s ease;
+}
+
+.image-container:hover .overlay-text {
+    top: 50%;
+    left: 24%;
+    transform: translate(-50%);
+    opacity: 1;
+} */
+
+
+.image-container .overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    /* left side position */
+    transform: translateY(40px);
+    /* start from bottom */
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+    transition: all 0.4s ease;
+}
+
+.image-container:hover .overlay-text {
+    transform: translateY(-50%);
+    /* move to center vertically */
+    opacity: 1;
+}
+
+.image-container::after {
+    content: "";
+    cursor: pointer;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-color);
+    opacity: 0;
+    /* invisible initially */
+    transition: 0.3s ease;
+}
+
+.image-container:hover::after {
+    opacity: 0.8;
+    /* adjust for how dark you want */
+}
+
+.gallery {
+    width: 100%;
+    position: absolute;
+
+    left: 50%;
+    transform: translateX(-50%);
+    /* column-count: 4;  it spacify the number of columns  */
+    columns: 320px;
+    column-gap: 16px;
+    /* gap between columns */
+    padding: 16px
+}
+
+/* .image-container .overlay-text {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  z-index: 1;
+  transition: 0.3s ease;
+  pointer-events: none; 
+} */
+
+
+
+/* .image-container:hover .overlay-text {
+    opacity: 1;
+} */
+
+/* testimonals  */
+
+.custom-image-size {
+    width: 80px !important;
+    height: 80px;
+}
+
+.custom-border-testimonal {
+    border: 2px solid black;
+}
+
+.owl-dots {
+    margin-top: 40px !important;
+    display: block !important;
+}
+
+.owl-dot span {
+    width: 15px !important;
+    height: 15px !important;
+    border: 1.5px solid var(--secondary-color) !important;
+    background: none !important;
+}
+
+.owl-dot.active span {
+    background-color: var(--secondary-color) !important;
+}
+
+/* pricing  */
+.custom-border-pricing {
+    border: 1px solid black;
+    border-radius: 25px 0px 25px 25px;
+}
+
+.custom-border-pricing:hover {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.custom-card-width {
+    width: 20rem;
+}
+
+
+
+/* contacts  */
+.custom-input-border {
+    box-shadow: 0px 2px 0px black;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border: 1px solid #0d6efd !important;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25) !important;
+}
+
+.btn-submit {
+    transition: all 0.4s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    transform: scale(1.07);
+}
+
+.maps {
+    width: 420px;
+    height: 280px;
+}
+
+
+.icons-footer {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.icons-footer a {
+    color: var(--primary-color);
+}
+
+.icons-footer:hover {
+    background-color: var(--primary-color);
+    transform: scale(0.9);
+}
+
+.icons-footer:hover a {
+    color: var(--secondary-color);
+    transform: scale(0.9);
+}
+
+
+@media (max-width: 768px) {
+    .card-width {
+        width: 98%;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    .custom-card-width {
+        width: 24rem;
+    }
+}
